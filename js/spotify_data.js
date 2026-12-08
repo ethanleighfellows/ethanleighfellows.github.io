@@ -1,6 +1,6 @@
 // This file is automatically updated via a background process to keep Spotify data fresh without exposing credentials.
 window.SPOTIFY_DATA = {
-    updated_at: "2026-12-07",
+    updated_at: "2026-12-08",
     tracks: [
         {
                 "id": "4WjEY877D3AgyMLqMKrUsV",
